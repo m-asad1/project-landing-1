@@ -1,0 +1,143 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  color: #222;
+  background: #f7f7f7;
+  scroll-behavior: smooth;
+}
+
+/* Navbar */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 4rem;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+.logo span {
+  color: #0077ff;
+}
+
+nav a {
+  margin-left: 2rem;
+  text-decoration: none;
+  color: #222;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+nav a:hover {
+  color: #0077ff;
+}
+
+/* Hero Section */
+.hero {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(120deg, #0077ff, #00d4ff);
+  color: white;
+  text-align: center;
+  padding: 0 2rem;
+  animation: fadeIn 1.5s ease;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+.hero-content h1 span {
+  color: #ffdd00;
+}
+.hero-content p {
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+#cta-btn {
+  padding: 0.8rem 1.8rem;
+  border: none;
+  border-radius: 25px;
+  background: #ffdd00;
+  color: #222;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+#cta-btn:hover {
+  transform: scale(1.1);
+}
+
+/* Sections */
+section {
+  padding: 6rem 4rem;
+  text-align: center;
+}
+
+.about, .projects, .contact {
+  background: white;
+  margin: 4rem auto;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+  transition: transform 0.3s ease;
+}
+.about:hover, .projects:hover, .contact:hover {
+  transform: translateY(-5px);
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.project-card {
+  background: #0077ff;
+  color: white;
+  padding: 2rem;
+  border-radius: 15px;
+  font-weight: 500;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+.project-card:hover {
+  background: #005fd4;
+  transform: scale(1.05);
+}
+
+/* Footer */
+footer {
+  background: #111;
+  color: #fff;
+  text-align: center;
+  padding: 1rem;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 2rem;
+  }
+  nav {
+    display: none;
+  }
+}
